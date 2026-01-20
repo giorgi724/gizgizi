@@ -1,0 +1,206 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header,
+main,
+footer {
+    padding: 40px 120px;
+}
+
+header {
+    height: 30vw;
+    background-image: url('./images//desktop/image-hero.jpg');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    width: 500px;
+
+}
+
+a {
+    color: white;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+a:hover {
+    border-bottom: 3px solid white;
+}
+
+header p {
+    margin-top: 50PX;
+    color: white;
+    border: 2PX solid white;
+    width: 310PX;
+    font-size: 40PX;
+    padding: 10PX;
+}
+
+.one {
+
+    position: relative;
+}
+
+.img {
+    background-image: url('./images/desktop/image-interactive.jpg');
+    background-repeat: no-repeat;
+    width: 60%;
+    height: 500px;
+}
+
+.text {
+    background-color: white;
+    padding: 40px;
+
+    width: 40%;
+    position: absolute;
+    top: 220px;
+    right: 170px;
+}
+
+.text h2 {
+    font-weight: 300;
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.text p {
+    line-height: 2;
+}
+
+.two {
+    margin-top: 40px;
+    display: flex;
+    justify-content: space-between;
+}
+
+
+.two h2 {
+    font-size: xx-large;
+    font-weight: 400;
+}
+
+button {
+    padding: 0px 40px;
+}
+
+button:hover {
+    background-color: black;
+    color: white;
+}
+
+
+.cards {
+    padding: 20px;
+    margin-top: 40px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2%;
+    flex-direction: row;
+    border: 2px solid red;
+}
+
+.card {
+    margin-bottom: 20px;
+    width: calc(25% - 20px);
+    height: 300px;
+    position: relative;
+
+}
+
+h3 {
+    position: absolute;
+    left: 10px;
+    bottom: 10px;
+    color: white;
+    font-size: 20px;
+    padding: 15px 30px;
+
+}
+
+.photo-one {
+    background-image: url('./images/desktop/image-deep-earth.jpg');
+    background-repeat: no-repeat;
+    height: 100%;
+}
+
+.photo-two {
+    height: 100%;
+     background-repeat: no-repeat;
+    background-image: url('./images/desktop/image-night-arcade.jpg');
+}
+
+.photo-three {
+    height: 100%;
+     background-repeat: no-repeat;
+    background-image: url('./images/desktop/image-soccer-team.jpg');
+}
+
+.photo-four {
+    height: 100%;
+     background-repeat: no-repeat;
+    background-image: url('./images/desktop/image-grid.jpg');
+}
+
+.photo-five {
+    height: 100%;
+     background-repeat: no-repeat;
+    background-image: url('./images/desktop/image-from-above.jpg');
+}
+
+.photo-six {
+    height: 100%;
+     background-repeat: no-repeat;
+    background-image: url('./images/desktop/image-pocket-borealis.jpg');
+}
+
+.photo-seven {
+    height: 100%;
+     background-repeat: no-repeat;
+    background-image: url('./images/desktop/image-curiosity.jpg');
+}
+
+.photo-eight {
+    height: 100%;
+     background-repeat: no-repeat;
+    background-image: url('./images/desktop/image-fisheye.jpg');
+}
+
+footer {
+    justify-content: space-between;
+    background-color: black;
+    color: white;
+    display: flex;
+}
+
+.left nav {
+    margin-top: 20px;
+}
+
+.right div {
+    display: flex;
+    justify-content: flex-end;
+    gap: 5%;
+    margin-bottom: 20px;
+}
+
+@media (max-width: 900px) {
+    .card{
+        width: calc(50% - 2%);
+        padding:20px ;
+    }
+}
